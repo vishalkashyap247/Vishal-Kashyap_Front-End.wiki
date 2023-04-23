@@ -25,7 +25,7 @@ Answer:
 
 5. The `isSelected` prop in the `SingleListItem` component should be a boolean that determines whether the item is selected or not. It should not be the `selectedIndex` state variable itself.
 
-### Q3. Fixed and Optimized code here or [click here](https://github.com/vishalkashyap247/Vishal-Kashyap_Front-End/blob/main/List.jsx)
+### Q3. Fixed and Optimized code here or [click here](https://github.com/vishalkashyap247/Vishal-Kashyap_Front-End/blob/main/List.jsx) or just check code section and List.jsx file
 ```javascript
 import React, { useState, useEffect, memo } from "react";
 import PropTypes from "prop-types";
